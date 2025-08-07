@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KAREN ATUBAN | My Hobbies</title>
+  <style>
+    /* Base reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: url('ren.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px 30px;
+      border-radius: 12px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      margin: 20px 0;
+      box-shadow: 0 0 10px black;
+    }
+
+    video {
+      width: 100%;
+      max-width: 500px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 10px black;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background-color: transparent;
+      border: 2px solid white;
+      border-radius: 6px;
+      color: white;
+      text-decoration: none;
+      font-size: 1rem;
+      text-shadow: 1px 1px 3px black;
+      transition: all 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: white;
+      color: black;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My Hobbies</h1>
+    <p>
+      One of my favorite hobbies is traveling, hiking, skating, listening to music and singing.
+      I also enjoy watching movies, as it gives me a sense of relaxation. In my free time,
+      I love spending time with my friends as it relieves my stress.
+    </p>
+
+    <!-- Hobby Image -->
+    <img src="ren.jpg" alt="Karen enjoying her hobbies">
+
+    <!-- Hobby Videos (Use your actual video files here) -->
+    <video controls>
+      <source src="your-video1.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <video controls>
+      <source src="your-video2.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Back Button -->
+    <a class="back-button" href="index.html">← Back to Home</a>
+  </div>
+</body>
+</html>
